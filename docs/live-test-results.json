@@ -1,0 +1,31 @@
+{
+  "school": {
+    "pages": 557,
+    "first_second_distinct": true,
+    "last_previous_verified": true,
+    "query": "장학",
+    "search_items": 11
+  },
+  "department": {
+    "pages": 55,
+    "first_second_distinct": true,
+    "last_previous_verified": true,
+    "query": "PCCE",
+    "search_items": 10
+  },
+  "downloads": [
+    {
+      "bytes": 240913,
+      "format": "PDF"
+    },
+    {
+      "bytes": 73216,
+      "signature": "d0cf11e0a1b11ae1",
+      "format": "HWP"
+    }
+  ],
+  "menu": {
+    "first_date": "2026-10-19",
+    "days": 5
+  }
+}

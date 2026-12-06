@@ -1,0 +1,27 @@
+name: 버그 제보
+description: 재현 가능한 오류나 화면 문제를 알려 주세요.
+title: '[Bug] '
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 발생한 문제와 기대한 동작
+      description: 개인정보나 인증 정보를 포함하지 말아 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서
+      placeholder: '예: 학과 선택 → 공지사항 → 다음 페이지 → 오류'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 실행 환경
+      placeholder: '예: Android 14 / Chrome / 화면 너비 390px'
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 화면 캡처 또는 오류 메시지

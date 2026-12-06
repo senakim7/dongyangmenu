@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2463eb">
+  <meta name="description" content="동양미래대학교의 공지와 식단을 한곳에서 확인하세요.">
+  <title>동양 캠퍼스 · 학교생활 한눈에</title>
+  <link rel="stylesheet" href="/api/assets/styles.css">
+  <script src="/api/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">본문으로 이동</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brand-icon">D<span>·</span></span><span>동양 캠퍼스<small>DONGYANG CAMPUS</small></span></a>
+    <p class="nav-label">나의 캠퍼스</p>
+    <nav class="navigation" aria-label="주 메뉴">
+      <a href="#home" data-nav="home"><span data-icon="home"></span>홈</a>
+      <a href="#notice" data-nav="notice"><span data-icon="notice"></span>공지사항</a>
+      <a href="#menu" data-nav="menu"><span data-icon="menu"></span>학식</a>
+      <a href="#settings" data-nav="settings"><span data-icon="settings"></span>설정</a>
+    </nav>
+    <div class="sidebar-foot"><span class="live-dot"></span>학교생활에 필요한 정보만<small>동양미래대학교 비공식 정보 서비스</small></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><a href="#home" class="mobile-brand">동양 캠퍼스<span>·</span></a><span class="topbar-label">오늘도, 한 걸음 더.</span><a href="#settings" class="dept-shortcut" id="dept-shortcut">학과 선택 <span aria-hidden="true">⌄</span></a></header>
+    <main id="content" tabindex="-1" aria-busy="false"></main>
+    <footer class="footer">학교 홈페이지에서 제공하는 공개 정보를 전달합니다.<br>정확한 안내와 변경 사항은 원본 게시글을 확인해 주세요.<br><a href="/api/privacy">개인정보처리방침</a> · <a href="/api/licenses">오픈소스 라이선스</a> · <a href="mailto:djkcookie3800@gmail.com">개발자 문의</a></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

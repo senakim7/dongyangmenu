@@ -1,0 +1,121 @@
+{
+  "date_kst": "2026-10-29",
+  "version_name": "1.1.0",
+  "version_code": 3,
+  "application_id": "com.example.dongyangmenu",
+  "compile_sdk": 36,
+  "target_sdk": 36,
+  "min_sdk": 34,
+  "toolchain": {
+    "agp": "8.11.1",
+    "gradle": "8.14",
+    "kotlin": "2.2.21",
+    "jdk": 17
+  },
+  "server_tests": {
+    "passed": 46
+  },
+  "android_unit_tests": {
+    "debug_passed": 4,
+    "release_passed": 4
+  },
+  "android_device_tests": {
+    "api": 36,
+    "passed": 6,
+    "source": "APK generated from the signed release AAB; test-only APK signed with the local debug identity for instrumentation"
+  },
+  "legal_browser_checks": [
+    {
+      "document": "privacy",
+      "width": 360,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "privacy",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "privacy",
+      "width": 430,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "privacy",
+      "width": 768,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "privacy",
+      "width": 1280,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "licenses-expanded-apache",
+      "width": 360,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "licenses-expanded-apache",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "licenses-expanded-apache",
+      "width": 430,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "licenses-expanded-apache",
+      "width": 768,
+      "horizontal_overflow": false
+    },
+    {
+      "document": "licenses-expanded-apache",
+      "width": 1280,
+      "horizontal_overflow": false
+    }
+  ],
+  "bundletool_validation": true,
+  "jarsigner_verification": true,
+  "signed_release_update": {
+    "from": "1.0.1",
+    "to": "1.1.0",
+    "installed": true,
+    "debugging_blocked": true
+  },
+  "oss": {
+    "resolved_artifacts": 64,
+    "unique_libraries": 60,
+    "supplemental_license": "MPL-2.0",
+    "known_osv_advisories": 0
+  },
+  "privacy": {
+    "operator": "senakim7",
+    "contact": "djkcookie3800@gmail.com",
+    "azure_settings_verified": false,
+    "status": "draft pending actual region and retention confirmation; user deferred this check"
+  },
+  "production_deployed": false,
+  "play_uploaded": false,
+  "physical_device_tested": false,
+  "artifacts": [
+    "release/DongyangCampus-1.1.0.aab",
+    "release/DongyangCampus-1.1.0.apk",
+    "release/SHA256SUMS.txt"
+  ],
+  "screenshots": [
+    "docs/screenshots/play-privacy-api36.png",
+    "docs/screenshots/play-licenses-api36.png"
+  ],
+  "lint": {
+    "debug": {
+      "errors": 0,
+      "warnings": 61
+    },
+    "release": {
+      "errors": 0,
+      "warnings": 61
+    }
+  }
+}

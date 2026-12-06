@@ -1,0 +1,10 @@
+* text=auto eol=lf
+server/legal/license-texts/* -whitespace
+server/legal/licenses.html -whitespace
+*.bat text eol=crlf
+*.png binary
+*.webp binary
+*.jar binary
+gradlew text eol=lf
+# Captured upstream HTML is kept as supplied by the school.
+server/tests/fixtures/*.html -whitespace

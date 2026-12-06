@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/background_gray">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="내 캠퍼스 설정" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_marginBottom="24dp" />
+<TextView android:id="@+id/tvCurrentDept" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="현재 학과" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/text_primary" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnChangeDept" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="학과 변경하기" android:layout_marginBottom="24dp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="서비스 안내" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/text_primary" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="학생이 제작한 비공식 학교 정보 앱입니다. 정확한 안내와 변경 사항은 원본 게시글을 확인해 주세요." android:textSize="15sp" android:lineSpacingExtra="5dp" android:paddingVertical="12dp" android:textColor="@color/text_secondary" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnPrivacy" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="개인정보처리방침" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnLicenses" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="오픈소스 라이선스" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnContact" style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="개발자 문의" />
+<TextView android:id="@+id/tvVersion" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="16dp" android:textSize="13sp" android:textColor="@color/text_secondary" />
+</LinearLayout>
+</ScrollView>

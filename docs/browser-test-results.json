@@ -1,0 +1,35 @@
+{
+  "checks": [
+    "home-360",
+    "home-390",
+    "home-430",
+    "home-768",
+    "home-1280",
+    "home-1440",
+    "school-first-to-second",
+    "last-page-previous",
+    "department-pagination",
+    "search-and-detail-back-state",
+    "detail-360",
+    "detail-390",
+    "detail-430",
+    "detail-768",
+    "detail-1280",
+    "browser-korean-download-607-bytes",
+    "demo-weekly-menu",
+    "api-error-state",
+    "empty-state",
+    "table-image-longurl-360",
+    "table-image-longurl-390",
+    "table-image-longurl-430",
+    "table-image-longurl-768",
+    "table-image-longurl-1280",
+    "dark-mode"
+  ],
+  "errors": [],
+  "download": {
+    "name": "예시 장학 신청서.pdf",
+    "bytes": 607,
+    "saved": "server/downloads/browser-예시 장학 신청서.pdf"
+  }
+}

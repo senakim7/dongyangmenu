@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dongyang Palette -->
+    <color name="dongyang_blue">#245EE3</color>
+    <color name="dongyang_light_blue">#00B0F0</color>
+    <color name="background_gray">#F6F8FC</color>
+    <color name="campus_surface">#FFFFFF</color>
+    <color name="campus_blue_soft">#EDF3FF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#657287</color>
+    <color name="card_stroke">#E0E0E0</color>
+</resources>

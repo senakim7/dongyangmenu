@@ -1,0 +1,58 @@
+# IDE and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!server/.vscode/settings.json
+
+# Android / Gradle output and machine-specific SDK paths
+.gradle/
+.kotlin/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+/release/
+
+# Local configuration, credentials, and signing material
+.env
+.env.*
+!.env.example
+local.settings.json
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+key.properties
+.signing/
+
+# Python and optional browser-test dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+*.log
+
+# Local school downloads and the preserved pre-refactor backup
+/server/downloads/
+/server/legacy_function_app.py
+
+# Keep a small, selected set of product screenshots in the repository
+/docs/screenshots/*
+!/docs/screenshots/android-home.png
+!/docs/screenshots/home-1280.png
+!/docs/screenshots/home-390.png
+!/docs/screenshots/detail-390.png
+!/docs/screenshots/settings-dark-1280.png
+!/docs/screenshots/play-privacy-api36.png
+!/docs/screenshots/play-licenses-api36.png

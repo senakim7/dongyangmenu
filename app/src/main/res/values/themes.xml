@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DongyangMenu" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/dongyang_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dongyang_light_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background_gray</item>
+        <item name="colorSurface">@color/campus_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorPrimaryContainer">@color/campus_blue_soft</item>
+        <item name="colorSecondaryContainer">@color/campus_blue_soft</item>
+        <item name="colorOnSecondaryContainer">@color/dongyang_blue</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/dongyang_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.DongyangMenu" parent="Base.Theme.DongyangMenu" />
+</resources>

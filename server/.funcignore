@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+tests/
+legacy_function_app.py
+local.settings.json
+downloads/

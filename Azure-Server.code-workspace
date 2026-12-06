@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "DongyangMenu Azure Server",
+      "path": "server"
+    }
+  ],
+  "settings": {
+    "azureFunctions.deploySubpath": ".",
+    "azureFunctions.scmDoBuildDuringDeployment": true,
+    "azureFunctions.projectLanguage": "Python",
+    "azureFunctions.projectRuntime": "~4",
+    "azureFunctions.projectLanguageModel": 2
+  }
+}
